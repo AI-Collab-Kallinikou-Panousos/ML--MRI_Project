@@ -1,0 +1,12 @@
+
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+scikit-learn
+tqdm
+scipy
+scikit-image
+opencv-python
+PyWavelets
